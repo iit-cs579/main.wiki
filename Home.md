@@ -1,1 +1,3 @@
-Welcome to the main wiki!
+Welcome to the CS579 Wiki.
+
+- [[Project Teams]]
