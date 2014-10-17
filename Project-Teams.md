@@ -12,3 +12,4 @@
 - [Sherry Zhao, Alaa Ayach](http://enter_link_here)
 - [Dylan Boliske](https://github.com/dboliske/cs579-project)
 - [Jiada Tu, Lv Zhang](https://github.com/Toendex/CS579-final-project)
+- [Wender Xavier, Amin, Elaine Resende](http://enter_link_here)
