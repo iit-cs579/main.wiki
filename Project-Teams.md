@@ -6,7 +6,7 @@
 - [Hanlu Feng, Xuesi Jian, Xinzhou Zhou](http://enter_link_here)
 - [Maria Ramirez](https://github.com/mramire8/osna)
 - [Hang Li, Lu Wang](http://enter_link_here)
-- [Mitali Nandargikar, Saurabh Katkar, Akshaya Hebbar](https://github.com/iit-cs579/mitali3-asg/tree/master/Project)
+- [Mitali Nandargikar, Saurabh Katkar, Akshaya Hebbar](https://github.com/Mitali3/CS579_Project)
 - [Nirmal kumar Ravi](https://github.com/nravi89/snaproject.git)
 - [Ryan Ellison, Richard Hui](http://enter_link_here)
 - [Sherry Zhao, Alaa Ayach](http://enter_link_here)
