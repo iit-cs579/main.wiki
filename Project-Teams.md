@@ -2,7 +2,7 @@
 
 **Presenting Wednesday, October 22**
 
-- [Radhika Kalyanaraman, Peng Wang, Junzhe Zheng](http://enter_link_here)
+- [Radhika Kalyanaraman, Peng Wang, Junzhe Zheng](https://github.com/pwang111/CS579-Project)
 - [Jiaqi Chen, Xingtan Hu, Xiaoyang Lu](http://github.com/jchen111/Project)
 - [Qiyuan Zheng, Yangzhi Hong, Qianqi Guan](http://enter_link_here)
 - [Hanlu Feng, Xuesi Jian, Xinzhou Zhou](http://enter_link_here)
