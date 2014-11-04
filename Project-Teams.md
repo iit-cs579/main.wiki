@@ -16,7 +16,7 @@
 - [Hang Li, Lu Wang](http://enter_link_here)
 - [Mitali Nandargikar, Saurabh Katkar, Akshaya Hebbar](https://github.com/Mitali3/CS579_Project)
 - [Nirmal kumar Ravi](https://github.com/nravi89/snaproject.git)
-- [Yixuan Zhao, Alaa Ayach](https://github.com/sherryzhao1006/cs579project/blob/master/CS%20579.pdf)
+- [Yixuan Zhao, Alaa Ayach](https://github.com/sherryzhao1006/cs579-project)
 - [Dylan Boliske](https://github.com/dboliske/cs579-project)
 - [Jiada Tu, Lv Zhang](https://github.com/Toendex/CS579-final-project)
 - [Wender Xavier, Amin, Elaine Resende](https://github.com/wenderxavier/Project)
