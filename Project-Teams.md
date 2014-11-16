@@ -13,7 +13,9 @@
 
 **Presenting Monday, October 20**
 
-- [Hang Li, Lu Wang](http://enter_link_here)
+- Hang Li, Lu Wang 
+([mirror:github](https://github.com/Gateswong/iit-cs579-project))
+([origin:bitbucket](http://bitbucket.gatesice.com/iit-cs579-project))
 - [Mitali Nandargikar, Saurabh Katkar, Akshaya Hebbar](https://github.com/Mitali3/CS579_Project)
 - [Nirmal kumar Ravi](https://github.com/nravi89/snaproject.git)
 - [Yixuan Zhao, Alaa Ayach](https://github.com/sherryzhao1006/cs579-project)
