@@ -1,6 +1,6 @@
 **Please enter below your group members and a link to a GitHub repository for your project.**
 
-**Presenting Wednesday, October 22**
+**Presenting Monday, December 1**
 
 - [Radhika Kalyanaraman, Peng Wang, Junzhe Zheng](https://github.com/pwang111/CS579-Project)
 - [Jiaqi Chen, Xingtan Hu, Xiaoyang Lu](http://github.com/jchen111/Project)
@@ -11,7 +11,7 @@
 
 --
 
-**Presenting Monday, October 20**
+**Presenting Wednesday, December 3**
 
 - Hang Li, Lu Wang 
 ([mirror:github](https://github.com/Gateswong/iit-cs579-project))
