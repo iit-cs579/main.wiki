@@ -5,7 +5,7 @@
 - [Radhika Kalyanaraman, Peng Wang, Junzhe Zheng](https://github.com/pwang111/CS579-Project)
 - [Jiaqi Chen, Xingtan Hu, Xiaoyang Lu](http://github.com/jchen111/Project)
 - [Qiyuan Zheng, Yangzhi Hong, Qianqi Guan](https://github.com/EricYangzhiHong/CS579project)
-- [Hanlu Feng, Xuesi Jian, Xinzhou Zhou](http://enter_link_here)
+- [Hanlu Feng, Xuesi Jian, Xinzhou Zhou](https://github.com/fhlkm/project)
 - [Ryan Ellison, Richard Hui](https://github.com/Datguyovrder/project)
 - [Maria Ramirez](https://github.com/mramire8/osna)
 
