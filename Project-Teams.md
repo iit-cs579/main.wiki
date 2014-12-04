@@ -16,7 +16,7 @@
 - Hang Li, Lu Wang 
 ([mirror:github](https://github.com/Gateswong/iit-cs579-project))
 ([origin:bitbucket](http://bitbucket.gatesice.com/iit-cs579-project))
-- [Mitali Nandargikar, Saurabh Katkar, Akshaya Hebbar](https://github.com/Mitali3/CS579_Project)
+- [Mitali Nandargikar, Saurabh Katkar, Akshaya Hebbar](https://github.com/iit-cs579/sskhandle-asg/tree/master/project.)
 - [Nirmal kumar Ravi](https://github.com/nravi89/snaproject.git)
 - [Yixuan Zhao, Alaa Ayach](https://github.com/sherryzhao1006/cs579-project)
 - [Dylan Boliske](https://github.com/dboliske/cs579-project)
