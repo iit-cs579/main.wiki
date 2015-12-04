@@ -13,3 +13,4 @@
 - [Shivank Bajpai - Sagar Arora] (https://github.com/iit-cs579/shivankb-asg/tree/master/project)
 - [Datta Prasad Joshi - Kaushik Vaghasiya] (https://github.com/iit-cs579/dattajoshi-asg/tree/master/project)
 - [Amit Thakral - Sanyam Sachdeva] (https://github.com/iit-cs579/amitthakral-asg/tree/master/project)
+- [Karthik Bangalore Mani - Suhas Srinivasa Bhat] (https://github.com/iit-cs579/karthikbmk-asg/tree/master/project)
